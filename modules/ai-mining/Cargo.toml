@@ -1,0 +1,18 @@
+[package]
+name = "ai-mining"
+version = "0.1.0"
+edition = "2021"
+description = "AI Mining module for Laxaum blockchain"
+
+[dependencies]
+codec = { package = "parity-scale-codec", version = "3.6.4", default-features = false, features = ["derive"] }
+scale-info = { version = "2.8.0", default-features = false, features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+chrono = { version = "0.4", features = ["serde"] }
+
+[features]
+default = ["std"]
+std = [
+    "codec/std",
+    "scale-info/std",
+] 
